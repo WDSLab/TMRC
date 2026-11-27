@@ -5,6 +5,8 @@ clustering method that learns representations from several temporal features of 
 
 > Paper: *Temporal multi-features representation learning-based clustering for time-series data*, IEEE Access 12
 > (2024) 87675–87690. https://doi.org/10.1109/ACCESS.2024.3417888
+>
+> Author: Jaehoon Lee ([@ijaehun](https://github.com/ijaehun)) · questions via GitHub Issues
 
 <p align="center">
   <img src="figures/overallframework.png" alt="TMRC overall framework" width="100%"/>
@@ -92,7 +94,3 @@ Apache License 2.0 (`LICENSE`).
   doi={10.1109/ACCESS.2024.3417888}
 }
 ```
-
-## Contact
-
-Questions: GitHub Issues or dynamic97312@naver.com.
